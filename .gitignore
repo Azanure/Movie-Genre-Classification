@@ -1,0 +1,31 @@
+# --- Model Metadata & Weights ---
+saved_distilbert_balanced/
+saved_distilbert_model/
+*.bin
+*.pt
+*.pth
+model.safetensors
+
+# --- Dataset Files (Large CSVs) ---
+tmdb_dataset_raw.csv
+tmdb_dataset_cleaned.csv
+
+# --- Python & Jupyter Junk ---
+__pycache__/
+.ipynb_checkpoints/
+.ipython/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments ---
+venv/
+env/
+.venv/
+env.bak/
+venv.bak/
+
+# --- IDE & System Files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
